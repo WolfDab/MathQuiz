@@ -1,0 +1,10 @@
+Question 1: 1 + 1
+User's Answer: 2
+
+Question 2: * 3
+User's Answer: 6
+
+Question 3: / 5
+User's Answer: 2
+
+Final Score: 1 out of 3
